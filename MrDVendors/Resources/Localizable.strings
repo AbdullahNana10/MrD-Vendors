@@ -1,0 +1,63 @@
+"vendors_title" = "Vendors";
+"map_title" = "Map";
+"settings_title" = "Settings";
+
+"vendors_search_prompt" = "Search vendors";
+"vendors_add_accessibility" = "Add vendor";
+"vendors_add_action" = "Add a vendor";
+"vendors_empty_title" = "No vendors yet";
+"vendors_empty_message" = "Vendors you add will appear here. Search for a place to get started.";
+"vendors_no_results_title" = "No matching vendors";
+"vendors_no_results_message" = "Try a different search.";
+"vendors_loading" = "Loading vendors…";
+
+"favorite_add" = "Add to favorites";
+"favorite_remove" = "Remove from favorites";
+
+"common_something_went_wrong" = "Something went wrong";
+"common_try_again" = "Try Again";
+"common_dismiss" = "Dismiss";
+
+"map_unavailable_title" = "Map unavailable";
+"map_unavailable_message" = "Add a Google Maps API key to Secrets.xcconfig to enable the map.";
+
+"places_add_title" = "Add Vendor";
+"places_cancel" = "Cancel";
+"places_search_prompt" = "Search places";
+"places_loading" = "Searching places…";
+"places_prompt_title" = "Search for a place";
+"places_prompt_message" = "Enter a name or address to find a place to add as a vendor.";
+"places_empty_title" = "No places found";
+"places_empty_message" = "Try a different name or address.";
+"place_unknown_name" = "Unknown place";
+
+"appearance_section" = "Appearance";
+"appearance_footer" = "System is your default your device appearance. Light or Dark applies immediately across the whole app.";
+"appearance_system" = "System";
+"appearance_light" = "Light";
+"appearance_dark" = "Dark";
+
+"settings_token_section" = "Session Token";
+"settings_token_placeholder" = "Session token";
+"settings_token_footer" = "This token is stored securely in your iOS Keychain and sent with API requests. It is never shown in full once saved. To use the demo data, use: mrD_token_example_123.";
+"settings_save_token" = "Save Token";
+"settings_clear_token" = "Clear Token";
+"settings_status_section" = "Status";
+"settings_token_configured" = "Token configured";
+"settings_no_token_configured" = "No token configured";
+"settings_token_show" = "Show token";
+"settings_token_hide" = "Hide token";
+"settings_empty_token_error" = "Enter a session token to save.";
+"settings_token_saved" = "Session token saved securely.";
+"settings_token_save_failed" = "Couldn't save the token. Please try again.";
+"settings_token_removed" = "Session token removed.";
+"settings_token_remove_failed" = "Couldn't remove the token. Please try again.";
+
+"error_unauthorized" = "Your session has expired. Please sign in again in Settings.";
+"error_forbidden" = "You don't have permission to access this data.";
+"error_not_found" = "The requested data couldn't be found.";
+"error_server" = "The server returned an unexpected response. Please try again.";
+"error_decoding_failed" = "We couldn't read the latest data. Please try again.";
+"error_network_unavailable" = "No connection. Check your network and try again.";
+"error_missing_google_api_key" = "Google Maps isn't configured. Add an API key in Secrets.xcconfig.";
+"error_places_search_failed" = "Place search is unavailable right now. Please try again.";

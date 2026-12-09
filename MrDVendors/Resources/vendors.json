@@ -1,0 +1,94 @@
+{
+  "requiresToken": true,
+  "validToken": "mrD_token_example_123",
+  "vendors": [
+    {
+      "id": "ven-001",
+      "name": "Nando's Sandton City",
+      "address": "Shop L71, Sandton City, Cnr Rivonia Rd & 5th St, Sandhurst, Sandton, 2196",
+      "coordinate": {
+        "lat": -26.108589,
+        "lng": 28.053914
+      },
+      "isFavorite": false,
+      "updatedAt": "2025-06-01T12:00:00Z"
+    },
+    {
+      "id": "ven-002",
+      "name": "KFC Sandton City",
+      "address": "Food Court, Lower Level, Sandton City, 83 Rivonia Rd, Sandhurst, Sandton, 2196",
+      "coordinate": {
+        "lat": -26.109323,
+        "lng": 28.053005
+      },
+      "isFavorite": true,
+      "updatedAt": "2026-11-27T14:30:00Z"
+    },
+    {
+      "id": "ven-003",
+      "name": "McDonald's Sandton",
+      "address": "Rivonia Rd, Morningside, Sandton, 2057",
+      "coordinate": {
+        "lat": -26.097741,
+        "lng": 28.057038
+      },
+      "isFavorite": false,
+      "updatedAt": "2026-11-26T11:15:00Z"
+    },
+    {
+      "id": "ven-004",
+      "name": "Steers Sandton City",
+      "address": "Shop F4, Sandton City, 83 Rivonia Rd, Sandhurst, Sandton, 2196",
+      "coordinate": {
+        "lat": -26.11016,
+        "lng": 28.05427
+      },
+      "isFavorite": false,
+      "updatedAt": "2026-11-25T08:45:00Z"
+    },
+    {
+      "id": "ven-005",
+      "name": "Debonairs Pizza Sandton City",
+      "address": "Shop FC013, Sandton City Mall, 83 Rivonia Rd, Sandhurst, Sandton, 2196",
+      "coordinate": {
+        "lat": -26.108981,
+        "lng": 28.05269
+      },
+      "isFavorite": false,
+      "updatedAt": "2026-11-24T16:20:00Z"
+    },
+    {
+      "id": "ven-006",
+      "name": "Mugg & Bean Sandton City",
+      "address": "Shop U35, Sandton City, Sandton Dr, Sandhurst, Sandton, 2196",
+      "coordinate": {
+        "lat": -26.108562,
+        "lng": 28.05335
+      },
+      "isFavorite": false,
+      "updatedAt": "2026-11-23T10:05:00Z"
+    },
+    {
+      "id": "ven-007",
+      "name": "Ocean Basket Sandton City",
+      "address": "Food Court, Level 4, Sandton City, Sandton Dr, Sandhurst, Sandton, 2196",
+      "coordinate": {
+        "lat": -26.1076,
+        "lng": 28.0567
+      },
+      "isFavorite": false,
+      "updatedAt": "2026-11-22T13:40:00Z"
+    },
+    {
+      "id": "ven-008",
+      "name": "Burger King Rivonia",
+      "address": "60 Rivonia Rd, Sandhurst Centre, Chislehurston, Sandton, 2196",
+      "coordinate": {
+        "lat": -26.115224,
+        "lng": 28.049276
+      },
+      "isFavorite": true,
+      "updatedAt": "2026-11-21T09:30:00Z"
+    }
+  ]
+}
